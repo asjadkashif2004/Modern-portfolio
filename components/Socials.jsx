@@ -3,16 +3,16 @@ import Link from "next/link";
 import {
   RiYoutubeLine,
   RiInstagramLine,
-  RiFacebookLine,
   RiDribbbleLine,
   RiGithubLine,
   RiPinterestLine,
+  RiLinkedinLine,
 } from "react-icons/ri";
 
 export const socialData = [
   {
     name: "YouTube",
-    link: "https://youtube.com",
+    link: "https://www.youtube.com/@techmak6365",
     Icon: RiYoutubeLine,
   },
   {
@@ -21,30 +21,20 @@ export const socialData = [
     Icon: RiInstagramLine,
   },
   {
-    name: "Facebook",
-    link: "https://facebook.com",
-    Icon: RiFacebookLine,
-  },
-  {
-    name: "Dribbble",
-    link: "https://dribbble.com",
-    Icon: RiDribbbleLine,
-  },
-  {
-    name: "Pinterest",
-    link: "https://pinterest.com",
-    Icon: RiPinterestLine,
+    name: "Linkedin",
+    link: "https://www.linkedin.com/in/muhammad-asjad-kashif-3a0866406/",
+    Icon: RiLinkedinLine,
   },
   {
     name: "Github",
-    link: "https://github.com/sanidhyy/modern-portfolio",
+    link: "https://github.com/asjadkashif2004",
     Icon: RiGithubLine,
   },
 ];
 
 const Socials = () => {
   return (
-    <div className="flex items-center gap-x-5 text-lg">
+    <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-base sm:gap-x-5 sm:text-lg">
       {socialData.map((social, i) => (
         <Link
           key={i}

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BsArrowRight } from "react-icons/bs";
-import { Pagination } from "swiper";
+import { Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import "swiper/css";
@@ -9,53 +9,46 @@ import "swiper/css/free-mode";
 import "swiper/css/pagination";
 
 const workSlides = {
+
   slides: [
     {
       images: [
         {
-          title: "title",
-          path: "/thumb1.jpg",
-          link: "http://example.com",
+          title: "Aura X Website",
+          path: "/aurax.png",
+          link: "https://aura-x-architects.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb2.jpg",
-          link: "http://example.com",
+          title: "Deishop",
+          path: "/deishop.png",
+          link: "https://deishop.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb3.jpg",
-          link: "http://example.com",
+          title: "Little Loop world",
+          path: "/llw.png",
+          link: "https://littleloopworld.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb4.jpg",
-          link: "http://example.com",
+          title: "Portfolio",
+          path: "/portfolio.png",
+          link: "https://asjadkashif.vercel.app/",
         },
       ],
     },
     {
       images: [
         {
-          title: "title",
-          path: "/thumb4.jpg",
-          link: "http://example.com",
+          title: "EduWrap ",
+          path: "/eduwrap.png",
+          link: "https://github.com/asjadkashif2004/EduWrap",
         },
         {
-          title: "title",
-          path: "/thumb1.jpg",
-          link: "http://example.com",
+          title: "BorrowLia",
+          path: "/borrowlia.png",
+          link: "http://borrowlia.com/",
         },
-        {
-          title: "title",
-          path: "/thumb2.jpg",
-          link: "http://example.com",
-        },
-        {
-          title: "title",
-          path: "/thumb3.jpg",
-          link: "http://example.com",
-        },
+       
+       
       ],
     },
   ],

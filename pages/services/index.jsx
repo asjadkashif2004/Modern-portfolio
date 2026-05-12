@@ -5,44 +5,41 @@ import Circles from "../../components/Circles";
 import ServiceSlider from "../../components/ServiceSlider";
 import { fadeIn } from "../../variants";
 
-export const serviceData = [];
-
 const Services = () => {
   return (
-    <div className="h-full bg-primary/30 py-36 flex items-center">
+    <div className="relative min-h-full w-full bg-primary/30 py-20 sm:py-24 xl:py-28 pb-28 xl:pb-20">
       <Circles />
-      <div className="container mx-auto">
-        <div className="flex flex-col xl:flex-row gap-x-8">
-          {/* text */}
-          <div className="text-center flex xl:w-[30vw] flex-col lg:text-left mb-4 xl:mb-0">
+      <div className="container relative z-10 mx-auto max-w-[1280px] px-4 sm:px-5">
+        <div className="flex flex-col gap-10 xl:flex-row xl:items-start xl:gap-12 2xl:gap-16">
+          <header className="shrink-0 text-center xl:w-[min(100%,280px)] xl:text-left 2xl:w-[300px]">
             <motion.h2
               variants={fadeIn("up", 0.2)}
               initial="hidden"
               animate="show"
               exit="hidden"
-              className="h2 xl:mt-8"
+              className="h2 text-balance xl:mt-0"
             >
               My services <span className="text-accent">.</span>
             </motion.h2>
             <motion.p
-              variants={fadeIn("up", 0.4)}
+              variants={fadeIn("up", 0.35)}
               initial="hidden"
               animate="show"
               exit="hidden"
-              className="mb-4 max-w-[400px] mx-auto lg:mx-0"
+              className="mx-auto mt-4 max-w-md text-pretty text-[15px] leading-relaxed text-white/65 sm:text-base xl:mx-0"
             >
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
-              tempora eligendi, quisquam tempore sint reiciendis.
+              End-to-end delivery across web, mobile, data, and design — from
+              first prototype to production-ready systems, with performance and
+              clarity in mind.
             </motion.p>
-          </div>
+          </header>
 
-          {/* slider */}
           <motion.div
-            variants={fadeIn("down", 0.6)}
+            variants={fadeIn("up", 0.45)}
             initial="hidden"
             animate="show"
             exit="hidden"
-            className="w-full xl:max-w-[65%]"
+            className="min-w-0 flex-1 xl:pt-1"
           >
             <ServiceSlider />
           </motion.div>

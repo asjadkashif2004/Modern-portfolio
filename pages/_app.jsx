@@ -2,7 +2,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useRouter } from "next/router";
 
 import Layout from "../components/Layout";
-import Transition from "../components/Transition";
 
 import "../styles/globals.css";
 
@@ -11,9 +10,15 @@ function MyApp({ Component, pageProps }) {
 
   return (
     <Layout>
-      <AnimatePresence mode="wait">
-        <motion.div key={router.route} className="h-full">
-          <Transition />
+      <AnimatePresence mode="sync">
+        <motion.div
+          key={router.route}
+          className="min-h-full"
+          initial={{ opacity: 0.96 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0.98 }}
+          transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+        >
           <Component {...pageProps} />
         </motion.div>
       </AnimatePresence>
