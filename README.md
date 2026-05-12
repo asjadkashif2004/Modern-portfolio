@@ -59,15 +59,12 @@ modern-portfolio/
     |-- ProjectsBtn.jsx
     |-- ServiceSlider.jsx
     |-- Socials.jsx
-    |-- TestimonialSlider.jsx
     |-- TopLeftImg.jsx
-    |-- Transition.jsx
     |-- WorkSlider.jsx
   |- pages/
     |-- about/
     |-- contact/
     |-- services/
-    |-- testimonials/
     |-- work/
     |-- _app.jsx
     |-- index.jsx
@@ -125,7 +122,6 @@ You might encounter some bugs while using this app. You are more than welcome to
 Useful resources and dependencies that are used in Modern Portfolio.
 
 <!--- DEPENDENCIES_START --->
-- [@next/font](https://www.npmjs.com/package/@next/font): ^13.4.4
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.4.14
 - [eslint](https://www.npmjs.com/package/eslint): 8.41.0
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 13.4.3
